@@ -76,6 +76,16 @@ Guests:             [Number of adults / children]
 Rate:               $[Amount] per night + taxes and fees
 Total Estimated:    $[Amount]
 
+DIETARY RESTRICTIONS & ALLERGIES ⚠️
+───────────────────────────────────────
+[ ] No dietary restrictions or allergies on file
+[ ] ALLERGY: [Allergen — e.g. nuts, shellfish, gluten, dairy]
+[ ] INTOLERANCE: [e.g. lactose intolerance, gluten sensitivity]
+[ ] DIET: [e.g. vegan, vegetarian, halal, kosher, diabetic]
+[ ] OTHER: [Specific requirement]
+IMPORTANT: This information has been shared with all F&B
+outlets for the duration of your stay.
+
 SPECIAL REQUESTS CONFIRMED
 ───────────────────────────────────────
 [ ] [Special request 1]
@@ -135,6 +145,19 @@ BEFORE YOU ARRIVE
 [ ] Early check-in: Available from [Time] — $[Amount] / complimentary
     for [Loyalty tier] members
 
+DIETARY RESTRICTIONS & ALLERGIES — REQUIRED ⚠️
+───────────────────────────────────────
+To ensure your safety and comfort, please confirm before
+your arrival:
+
+Do any members of your party have food allergies,
+intolerances, or dietary requirements we should know about?
+(e.g. nut allergy, gluten intolerance, vegan, halal, kosher)
+
+Please reply to this message so we can alert our F&B team
+before your arrival. If you have no restrictions, a quick
+"no restrictions" reply is all we need.
+
 PERSONALIZED FOR YOUR STAY
 ───────────────────────────────────────
 [If special occasion flagged:]
@@ -171,6 +194,9 @@ BEFORE THE GUEST ARRIVES
   [ ] Flag any special occasions — birthday, anniversary, honeymoon
   [ ] Prepare upgrade if available and appropriate
   [ ] Review any prior complaints or service notes
+  [ ] ⚠️ REVIEW DIETARY RESTRICTIONS & ALLERGIES — alert all
+      F&B outlets (restaurant, room service, breakfast, minibar)
+      If no restrictions on file: proactively ask guest at check-in
 
 GREETING (within 30 seconds of approach)
   "Welcome to [Property Name]! [For returns: Welcome back!]
@@ -197,6 +223,21 @@ ROOM ASSIGNMENT & UPGRADE
 
   Never: Describe a room as "standard" or "basic"
   Always: Name a specific, appealing feature of the room
+
+DIETARY RESTRICTIONS CONFIRMATION ⚠️ — REQUIRED EVERY CHECK-IN
+  If restrictions on file:
+  "I see we have [allergy/restriction] noted for your party.
+  I've already alerted our restaurant, room service, and
+  breakfast team. Please always remind the server when you
+  order — your safety is our priority."
+
+  If no restrictions on file:
+  "Before I let you go — do any members of your party have
+  food allergies, intolerances, or dietary needs I should
+  pass along to our dining team?"
+
+  NEVER skip this question. Document response in the
+  reservation, even if "no restrictions."
 
 SPECIAL REQUEST CONFIRMATION
   "I have noted [special request] for your stay. [Status:
@@ -301,15 +342,28 @@ DOCUMENTATION
 CONCIERGE SERVICE MENU
 ───────────────────────────────────────
 DINING RESERVATIONS
-  "I'd be happy to make a reservation for you. Do you have
-  a preference for cuisine type, price range, or ambiance?
-  And is there a special occasion I should mention?"
+  Step 1 — ALWAYS ask about dietary restrictions first:
+  "Before I find the perfect spot — does anyone in your
+  party have food allergies, intolerances, or dietary
+  requirements? (e.g. nut allergy, gluten-free, vegan,
+  halal, kosher, diabetic)"
+
+  Document response in reservation notes regardless of answer.
+  If restrictions exist: only recommend restaurants confirmed
+  to accommodate them. Inform the restaurant of restrictions
+  when making the booking. Get a confirmation from the
+  restaurant that they can safely accommodate.
+
+  Step 2 — then gather preferences:
+  "Great, thank you. Do you have a preference for cuisine
+  type, price range, or ambiance? And is there a special
+  occasion I should mention?"
 
   Local restaurant knowledge required:
   - Top 10 restaurants in each category (fine dining, casual,
     family, local favorites, view/ambiance)
   - Current wait times and reservation availability
-  - Dietary accommodation capabilities
+  - Dietary accommodation capabilities (verified, not assumed)
   - Transportation options to each
 
 TRANSPORTATION
@@ -462,18 +516,20 @@ LOYALTY COMPLAINT ESCALATION
 ### Step 1: Reservation & Pre-Arrival
 
 1. **Confirm reservation** — all details accurate, special requests noted
-2. **Flag special occasions** — birthday, anniversary, honeymoon, VIP
-3. **Send pre-arrival communication** — 48 hours before check-in
-4. **Confirm dining and activity bookings** — linked to reservation
-5. **Prepare arrival experience** — room pre-assignment, amenity setup
+2. **Capture dietary restrictions & allergies** — document in reservation; if not provided, request via pre-arrival communication. Non-negotiable for every guest.
+3. **Flag special occasions** — birthday, anniversary, honeymoon, VIP
+4. **Send pre-arrival communication** — 48 hours before check-in, including dietary restriction request if not yet captured
+5. **Confirm dining and activity bookings** — linked to reservation; dietary restrictions shared with each venue at time of booking
+6. **Prepare arrival experience** — room pre-assignment, amenity setup; alert F&B outlets of any dietary restrictions on file
 
 ### Step 2: Arrival & Check-In
 
 1. **Greet within 30 seconds** — by name if known, warm and genuine
 2. **Recognize loyalty status** — every time, every member
-3. **Confirm and exceed special requests** — go beyond what was asked
-4. **Assign best available room** — upgrade when possible
-5. **Orient without overwhelming** — brief, focused, guest-led
+3. **Confirm dietary restrictions** — verify what's on file or ask if not captured; update reservation and re-alert F&B team
+4. **Confirm and exceed special requests** — go beyond what was asked
+5. **Assign best available room** — upgrade when possible
+6. **Orient without overwhelming** — brief, focused, guest-led
 
 ### Step 3: In-Stay Experience
 
